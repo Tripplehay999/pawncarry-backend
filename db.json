@@ -1,0 +1,18 @@
+{
+  "id": 2,
+  "username": "john",
+  "email": "john@Browne.com",
+  "password": "...",
+  "role": "user",
+  "balance": 125,
+  "paymentMethods": [
+    {
+      "type": "PayPal",
+      "account": "john.doe@gmail.com"
+    },
+    {
+      "type": "USDT",
+      "account": "- 1234567890"
+    }
+  ]
+}
